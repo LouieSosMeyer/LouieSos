@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="projects-test.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <img class="logo" src="./images/louie-web-logo.png" />
+      <ul class="nav-list">
+        <li class="nav-element">
+          <a href="/index.html"><h2>Projects</h2></a>
+        </li>
+        <li class="nav-element">
+          <a href="/teaching.html"><h2>Teaching</h2></a>
+        </li>
+        <li class="nav-element">
+          <a href="/about.html"><h2>About</h2></a>
+        </li>
+      </ul>
+    </nav>
+    <main class="scroll-container">
+      <div class="project-grid">
+        <flip-card
+          front-title="Exploring and Probing the Algorithmic Gaze on Bodies and Well-being"
+          front-img="/images/sleeping-bodies.png"
+          back-text="More details will come soon ࿔‧ ֶָ֢˚˖𐦍˖˚ֶָ֢ ‧࿔"
+        >
+        </flip-card>
+        <flip-card
+          front-title="Feminist Technoscience in Practice"
+          front-img="/images/feminist-practice.png"
+          back-text="More details will come soon ࿔‧ ֶָ֢˚˖𐦍˖˚ֶָ֢ ‧࿔"
+        >
+        </flip-card>
+        <flip-card
+          front-title="Fabulation Workshops"
+          front-img="/images/fabulation-workshops.png"
+          back-text="More details will come soon ࿔‧ ֶָ֢˚˖𐦍˖˚ֶָ֢ ‧࿔"
+        >
+        </flip-card>
+      </div>
+    </main>
+  </body>
+  <script type="module">
+    import { FlipCard } from "./cards.js";
+  </script>
+</html>
