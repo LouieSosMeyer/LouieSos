@@ -3,6 +3,7 @@ export class FlipCard extends HTMLElement {
   connectedCallback() {
     const frontTitle = this.getAttribute('front-title') || '';
     const frontImg = this.getAttribute('front-img') || '';
+    const frontVideo = this.getAttribute('front-video') || '';
     const backText = this.getAttribute('back-text') || '';
 
     this.innerHTML = `
@@ -11,6 +12,7 @@ export class FlipCard extends HTMLElement {
           <div class="card-front">
             <h3>${frontTitle}</h3>
             ${frontImg ? `<img src="${frontImg}" alt="${frontTitle}">` : ''}
+            ${frontVideo ? `<video src="${frontVideo}" autoplay loop type="video/mp4"></video >` : ''}
           </div>
           <div class="card-back">
             <h3>${backText}</h3>

@@ -4,14 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="projects.css" />
   </head>
   <body>
     <nav class="navbar">
-      <img class="logo" src="./images/louie-web-logo.png" />
+      <a href="/index.html"><img class="logo" src="./assets/louie-web-logo.png"></a>
       <ul class="nav-list">
         <li class="nav-element">
-          <a href="/project-test.html"><h2>Projects</h2></a>
+          <a href="/index.html"><h2>Projects</h2></a>
         </li>
         <li class="nav-element">
           <a href="/teaching.html"><h2>Teaching</h2></a>
@@ -21,38 +21,36 @@
         </li>
       </ul>
     </nav>
-    <div class="content">
-      <div class="card-container" id="card-container">
-        <div id="areaA" class="card">
-          <div class="card-content">
-            <h3>Exploring and Probing the Algorithmic Gaze <br> on Bodies and Well-being</h3>
-            <img src="/images/algorithmic-gaze-meyer-tsaknaki.png" />
-          </div>
-        </div>
-        <div id="areaB" class="card">
-          <div class="card-content">
-            <h3>Feminist Technoscience in Practice</h3>
-            <img src="/images/feminist-techno.png" />
-          </div>
-        </div>
-        <div id="areaC" class="card">
-          <div class="card-content">
-            <h3>
-              Queer Explorations of ML as a Design Material in Close to Body
-              Technologies
-            </h3>
-            <img src="/images/queer-explorations-bodies.png" />
-          </div>
-        </div>
-        <div id="areaD" class="card">
-          <div class="card-content">
-            <h3>Algorithmic Ways of Seeing</h3>
-            <img src="/images/algorithmic-ways-of-seeing.png" />
-          </div>
-        </div>
-        <div id="areaE" class="card">Card 5</div>
-        <div id="areaF" class="card">Card 6</div>
+    <main class="scroll-container">
+      <div class="project-grid">
+        <flip-card
+          front-title="Exploring and Probing the Algorithmic Gaze on Bodies and Well-being"
+          front-video="/assets/algo-purple.mp4"
+          back-text="More details coming soon ࿔‧ ֶָ֢˚˖𐦍˖˚ֶָ֢ ‧࿔"
+        >
+        </flip-card>
+        <flip-card
+          front-title="Feminist Technoscience in Practice"
+          front-img="/assets/feminist-practice.png"
+          back-text="More details coming soon ࿔‧ ֶָ֢˚˖𐦍˖˚ֶָ֢ ‧࿔"
+        >
+        </flip-card>
+        <flip-card
+          front-title="Fabulation Workshops"
+          front-img="/assets/fabulation-workshops.png"
+          back-text="More details coming soon ࿔‧ ֶָ֢˚˖𐦍˖˚ֶָ֢ ‧࿔"
+        >
+        </flip-card>
+        <flip-card
+          front-title="Algorithmic Ways of Seeing Art"
+          front-video="/assets/SMK-create.mp4"
+          back-text="More details coming soon ࿔‧ ֶָ֢˚˖𐦍˖˚ֶָ֢ ‧࿔"
+        >
+        </flip-card>
       </div>
-    </div>
+    </main>
   </body>
+  <script type="module">
+    import { FlipCard } from "./cards.js";
+  </script>
 </html>
