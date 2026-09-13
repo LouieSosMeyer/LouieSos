@@ -1,0 +1,285 @@
+:root {
+  /* Border width */
+  --custom-border-width: 1px;
+  --background-color-primary: #e6ddc4;
+
+  /* latest cream #FCDEAE*/
+
+  /*cream yellow. #f6eebc */
+  /* e8bcf6*/
+  /* e2b2f1*/
+}
+
+@font-face {
+  /*
+    Source - https://stackoverflow.com/a/43572725
+    Posted by Fidel
+    Retrieved 2026-04-24, License - CC BY-SA 3.0
+    */
+  font-family: MedievalSharp;
+  src: url("/fonts/MedievalSharp-Regular.ttf");
+}
+
+@font-face {
+  font-family: RobotoLight;
+  src: url("fonts/RobotoMono-Light.ttf");
+}
+
+@font-face {
+  font-family: RobotoMedium;
+  src: url("fonts/RobotoMono-Medium.ttf");
+}
+
+@font-face {
+  font-family: RobotoBold;
+  src: url("fonts/RobotoMono-Bold.ttf");
+}
+
+h2 {
+  font-family: "MedievalSharp", regular;
+  font-weight: 1000;
+  font-style: normal;
+  -webkit-text-stroke-color: #ad4525;
+  -webkit-text-stroke-width: 1px;
+  font-size: 2.4rem;
+  color: #ad4525;
+}
+
+h3 {
+  font-family: "RobotoLight";
+  /*-webkit-text-stroke-color: #e6acbf;
+  -webkit-text-stroke-width: 0.01px;*/
+  font-size: 20px;
+  color: #816557;
+  margin-left: 20px;
+  margin-right: 20px;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background-color-primary);
+  /*background-image: url("/assets/Visuals-24.png");
+  background-attachment: fixed;
+  background-size: cover;*/
+}
+
+.navbar {
+  height: 10vh;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--background-color-primary);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.nav-list {
+  list-style-type: none;
+  text-decoration: none;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-right: 40px;
+}
+
+.nav-element {
+  margin-left: 20px;
+  font-size: 24px;
+}
+
+.navbar a {
+  text-decoration: none;
+}
+
+.logo {
+  height: auto;
+  width: 180px;
+  margin-left: 20px;
+}
+
+.scroll-container {
+  display: flex;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  min-height: 90vh;
+  width: 100%;
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+  justify-content: center;
+  align-items: center;
+}
+
+.scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+.project-grid {
+  /* Replace display: grid with column-count */
+  /* display: grid; */
+  /*  grid-template-columns: 1fr 1fr; */
+  column-count: 2;
+  column-gap: 40px;
+  padding: 20px;
+  width: 100%;
+  column-width: auto; /* Ensures cards fill columns evenly */
+  height: fit-content;
+}
+
+/* @media screen and (max-width: 1200px) {
+  .project-grid {
+    column-gap: 20px;
+    row-gap: 20px;
+  }
+  h3 {
+    font-size: 18px;
+  }
+}
+*/
+@media screen and (max-width: 1000px) {
+  .project-grid {
+    column-gap: 20px;
+    row-gap: 20px;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+  h3 {
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .project-grid {
+    column-count: 1;
+  }
+  h2 {
+    font-size: 1.8rem;
+  }
+  h3 {
+    font-size: 1.2rem;
+  }
+  .logo {
+    width: 160px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .project-grid {
+    column-count: 1;
+  }
+  h2 {
+    font-size: 1.4rem;
+  }
+  h3 {
+    font-size: 1rem;
+  }
+  .logo {
+    width: 150px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .project-grid {
+    column-count: 1;
+  }
+  h3 {
+    font-size: 0.8rem;
+  }
+  .logo {
+    width: 140px;
+  }
+}
+
+/* 
+@media screen and (max-width: 600px) {
+  .project-grid {
+    column-count: 1;
+  }
+  h3 {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .project-grid {
+    column-count: 1;
+  }
+  h3 {
+    font-size: 14px;
+  }
+} */
+
+/* Flip card documentation
+https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_flip_card
+*/
+
+.card {
+  break-inside: avoid;
+  margin-bottom: 40px;
+  width: 100%;
+  perspective: 1000px;
+  border-style: solid;
+  border-width: 1px;
+  box-sizing: border-box; /* ADD THIS */
+  border-color: #816557;
+  padding: 2px; /* Give 2px breathing room for the border render */
+}
+
+.card-inner {
+  display: grid;
+  grid-template-areas: "stack";
+  background-color: var(--background-color-primary);
+  width: 100%;
+  transition: transform 1s;
+  transform-style: preserve-3d;
+}
+
+.card-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.card-back {
+  transform: rotateY(180deg);
+  background-color: #ad4525;
+}
+
+.card-back h3 {
+  color: #e6ddc4;
+}
+
+.card-front,
+.card-back {
+  grid-area: stack;
+  width: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  /* Replace standard border with inset box-shadow to prevent clipping */
+  /*box-shadow: 0 0 0 var(--custom-border-width) #000000;*/
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-inner,
+.card-front,
+.card-back {
+  box-sizing: border-box;
+}
+
+.card img {
+  max-width: 100%;
+  height: auto;
+}
+
+.card video {
+  max-width: 95%;
+  height: auto;
+  margin-bottom: 20px;
+}
