@@ -7,18 +7,19 @@
     <link rel="stylesheet" href="global-styles.css" />
   </head>
   <body>
-    <nav class="navbar">
-      <a href="/index.html"><img class="logo" src="./assets/louie-logo-brown.png"></a>
-      <ul class="nav-list">
-        <li class="nav-element">
-          <a href="/index.html"><h2> &lt;Projects&gt;</h2></a>
-        </li>
-        <li class="nav-element">
-          <a href="/teaching.html"><h2>Teaching</h2></a>
-        </li>
-        <li class="nav-element">
-          <a href="/about.html"><h2>About</h2></a>
-        </li>
+    <nav>
+      <a href="/index.html"
+        ><img class="logo" src="./assets/louie-logo-brown.png"
+      /></a>
+      <div class="burger-icon">
+      <h3>≡</h3>
+      </div>
+      <ul class="menu-list">
+        <li><a href="/index.html">Projects</a></li>
+        <li><a href="/teaching.html">Teaching</a></li>
+        <li><a href="#">Writing</a></li>
+        <li><a href="/about.html">About</a></li>
+        <!-- Add more menu items here -->
       </ul>
     </nav>
     <main class="scroll-container">
@@ -52,5 +53,13 @@
   </body>
   <script type="module">
     import { FlipCard } from "./cards.js";
+    function toggleMenu() {
+      let getMenu = document.querySelector(".mainMenu");
+      getMenu.classList.toggle("hamburger");
+    }
+
+    let getHamburger = document.querySelector("#toggle-bar");
+
+    getHamburger.addEventListener("click", toggleMenu);
   </script>
 </html>
