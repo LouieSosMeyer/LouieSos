@@ -69,9 +69,10 @@ body {
   text-decoration: none;
 }
 
-.logo {
-  height: 50px;
-  margin-left: 20px;
+.logo img { 
+  height: 35px; /* Adjust this number to fit your logo's preferred size */
+  width: auto;  /* Keeps the correct proportions */
+  display: block; 
 }
 .content{
   width: 100%;

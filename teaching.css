@@ -1,7 +1,9 @@
 :root {
   /* Border width */
   --custom-border-width: 1px;
-  --background-color-primary: #E6DDC4; 
+  --background-color-primary: #e6ddc4;
+  --red: #AD4525;
+  --brown: #816557;
 
   /* latest cream #FCDEAE*/
 
@@ -89,42 +91,66 @@ body {
 }
 
 
-.navbar {
-  height: 10vh;
-  width: 100%;
-  position: sticky; 
-  top: 0;
+.navbar { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center;
+  position: relative;
+  background: var(--background-color-primary); 
+  padding: 10px 20px; 
   z-index: 1000;
-  background-color: var(--background-color-primary);
-  display: flex;
-  flex-direction: row;
-  align-items: center;
 }
 
-.nav-list {
-  list-style-type: none;
-  text-decoration: none;
-  height: 100%;
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  margin-right: 40px;
+.burger { 
+  font-size: 24px; 
+  color: var(--red); 
+  background: none; 
+  border: none; 
+  cursor: pointer; 
 }
 
-.nav-element {
-  margin-left: 20px;
-  font-size: 24px;
+/* Mobile view: hidden by default, styled as a right-aligned dropdown box */
+.nav-links { 
+  display: none; 
 }
 
-.navbar a {
-  text-decoration: none;
+.nav-links a {
+  text-decoration: none; 
+}
+
+.nav-links.show { 
+  display: block; 
+  background: var(--background-color-primary);
+  position: absolute;   
+  top: 100%;            /* Positions it right at the bottom edge of the navbar */
+  right: 20px;          /* Aligns it to the right side, matching navbar padding */
+  min-width: 110px;     /* Gives the box a clean, consistent width */
+  border: solid;
+  border-color: var(--brown);
+  border-width: 1px;
+}
+
+.nav-links.show a { 
+  display: block; 
+  text-decoration: none; 
+  padding: 12px 16px;   /* Padding inside the box */
+  border-bottom: 1px solid rgba(129, 101, 87, 0.2); /* Optional: subtle separator line between links */
+}
+
+/* Removes the border on the very last link */
+.nav-links a:last-child {
+  border-bottom: none;
 }
 
 .logo {
-  height: auto;
-  width: 180px;
-  margin-left: 20px;
+  display: flex;       /* <-- Ensures the link container centers the image nicely */
+  align-items: start; 
+}
+
+.logo img { 
+  height: 50px; 
+  width: auto;  
+  display: block; 
 }
 
 .grid {
@@ -145,4 +171,79 @@ body {
     border-style: solid;
     border-width: 1px;
     padding: 5px;
+}
+
+@media screen and (max-width: 1000px) {
+  .project-grid {
+    column-gap: 20px;
+    row-gap: 20px;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+  h3 {
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .project-grid {
+    column-count: 1;
+  }
+  h2 {
+    font-size: 1.8rem;
+  }
+  h3 {
+    font-size: 1.2rem;
+  }
+  .logo {
+    width: 160px;
+  }
+}
+
+/* Tablet & Desktop view (min-width: 600px) */
+@media (min-width: 700px) {
+  .burger { 
+    display: none; 
+  }
+  .nav-links { 
+    display: flex !important; 
+    position: static;   /* Removes absolute positioning on desktop */
+    width: auto;        /* Resets width */
+    box-shadow: none;   /* Removes shadow on desktop */
+    background: transparent; 
+  }
+  .nav-links a { 
+    padding: 0 10px; 
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .project-grid {
+    column-count: 1;
+  }
+  h2 {
+    font-size: 1rem;
+  }
+  h3 {
+    font-size: 1rem;
+  }
+  .logo {
+    width: 150px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .project-grid {
+    column-count: 1;
+  }
+  h2 {
+    font-size: 0.8rem;
+  }
+  h3 {
+    font-size: 0.8rem;
+  }
+  .logo {
+    width: 140px;
+  }
 }

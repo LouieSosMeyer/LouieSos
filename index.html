@@ -7,50 +7,37 @@
     <link rel="stylesheet" href="global-styles.css" />
   </head>
   <body>
-    <nav>
-      <a href="/index.html"
-        ><img class="logo" src="./assets/louie-logo-brown.png"
-      /></a>
-      <div class="burger-icon">
-      <h3>≡</h3>
-      </div>
-      <ul class="menu-list">
-        <li><a href="/index.html">Projects</a></li>
-        <li><a href="/teaching.html">Teaching</a></li>
-        <li><a href="#">Writing</a></li>
-        <li><a href="/about.html">About</a></li>
-        <!-- Add more menu items here -->
-      </ul>
-    </nav>
+     <nav-bar></nav-bar>
     <main class="scroll-container">
       <div class="project-grid">
         <flip-card
-          front-title="Exploring and Probing the Algorithmic Gaze on Bodies and Well-being"
+          front-title="Probing the Algorithmic Gaze on Bodies and Well-being"
           front-video="/assets/algo-gaze-updated.mp4"
           back-text="More details coming soon ࿔‧ ֶָ֢˚˖𐦍˖˚ֶָ֢ ‧࿔"
         >
         </flip-card>
         <flip-card
           front-title="Feminist Technoscience in Practice"
-          front-img="/assets/feminist-practice.png"
+          front-video="/assets/feminist-technoscience.mp4"
           back-text="More details coming soon ࿔‧ ֶָ֢˚˖𐦍˖˚ֶָ֢ ‧࿔"
         >
         </flip-card>
         <flip-card
-          front-title="Fabulation Workshops"
+          front-title="Fabulating with Bodies, Data and Futures"
           front-img="/assets/fabulation-workshops.png"
           back-text="More details coming soon ࿔‧ ֶָ֢˚˖𐦍˖˚ֶָ֢ ‧࿔"
         >
         </flip-card>
         <flip-card
-          front-title="Algorithmic Ways of Exploring Digital Museum Collections"
+          front-title="Algorithmic Ways of Seeing Digital Museum Collections"
           front-video="/assets/SMK-create.mp4"
           back-text="More details coming soon ࿔‧ ֶָ֢˚˖𐦍˖˚ֶָ֢ ‧࿔"
         >
         </flip-card>
       </div>
     </main>
-  </body>
+  
+  <script type="module" src="navbar.js"></script>
   <script type="module">
     import { FlipCard } from "./cards.js";
     function toggleMenu() {
@@ -62,4 +49,5 @@
 
     getHamburger.addEventListener("click", toggleMenu);
   </script>
+  </body>
 </html>
