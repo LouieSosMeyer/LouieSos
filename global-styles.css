@@ -94,6 +94,14 @@ body {
   text-decoration: none; 
 }
 
+/* Style for the active nav link's heading */
+.nav-links a.active h2 {
+  text-decoration: underline;
+  text-decoration-color: var(--red);
+  text-underline-offset: 6px;
+  text-decoration-thickness: 0.5px;
+}
+
 .nav-links.show { 
   display: block; 
   background: var(--background-color-primary);
@@ -178,20 +186,24 @@ body {
   h3 {
     font-size: 1rem;
   }
+  .logo img {
+    height: 45px;
+  }
 }
 
 @media screen and (max-width: 800px) {
   .project-grid {
     column-count: 1;
   }
+
   h2 {
     font-size: 1.8rem;
   }
   h3 {
     font-size: 1.2rem;
   }
-  .logo {
-    width: 160px;
+  .logo img {
+    height: 40px;
   }
 }
 
@@ -221,9 +233,6 @@ body {
   }
   h3 {
     font-size: 1rem;
-  }
-  .logo {
-    width: 150px;
   }
 }
 

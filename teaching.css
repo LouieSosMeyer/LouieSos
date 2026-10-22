@@ -76,7 +76,7 @@ p {
 }
 
 p b{
-  color: #AD4525; 
+  color: var(--brown); 
   font-weight: 2000;
   font-family: "RobotoMedium";
 }
@@ -166,7 +166,7 @@ body {
     width: 100%;
     height: auto;
     overflow-y: auto;
-    background:  var(--background-color-primary);
+    background-color:  var(--background-color-primary); opacity: 0.95;
     border-color: #816557;
     border-style: solid;
     border-width: 1px;
@@ -222,6 +222,9 @@ body {
   .project-grid {
     column-count: 1;
   }
+  p{
+    font-size: 0.9rem;
+  }
   h2 {
     font-size: 1rem;
   }
@@ -236,6 +239,9 @@ body {
 @media screen and (max-width: 400px) {
   .project-grid {
     column-count: 1;
+  }
+  p{
+    font-size: 0.8rem;
   }
   h2 {
     font-size: 0.8rem;
