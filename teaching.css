@@ -1,15 +1,8 @@
 :root {
-  /* Border width */
   --custom-border-width: 1px;
   --background-color-primary: #e6ddc4;
   --red: #AD4525;
   --brown: #816557;
-
-  /* latest cream #FCDEAE*/
-
-  /*cream yellow. #f6eebc */
-  /* e8bcf6*/
-  /* e2b2f1*/
 }
 
 @font-face {
@@ -37,21 +30,14 @@
     src: url('fonts/RobotoMono-Bold.ttf');
 }
 
-
 h2 {
   font-family: "MedievalSharp", regular;
   font-weight: 1000;
   font-style: normal;
-  -webkit-text-stroke-color: #AD4525;
+  -webkit-text-stroke-color: #ad4525;
   -webkit-text-stroke-width: 1px;
-  font-size: 36px;
-  color: #AD4525;
-}
-
-@media screen and (max-width: 800px) {
-  h2 {
-    font-size: 20px;
-  }
+  font-size: 2.4rem;
+  color: var(--red)
 }
 
 h3 {
@@ -65,8 +51,6 @@ h3 {
 
 p {
   font-family: "RobotoLight";
-  /*-webkit-text-stroke-color: #e6acbf;
-  -webkit-text-stroke-width: 0.01px;*/
   font-size: 16px;
   color: #816557;
   margin-left: 20px;
@@ -89,7 +73,6 @@ body {
   background-attachment: fixed;
   background-size: cover;
 }
-
 
 .navbar { 
   display: flex; 
@@ -116,6 +99,21 @@ body {
 
 .nav-links a {
   text-decoration: none; 
+  display: flex; 
+  align-items: flex-end;
+  padding: 0 10px;
+}
+
+.nav-links h2 {
+  margin: 0;
+}
+
+/* Style for the active nav link's heading */
+.nav-links a.active h2 {
+  text-decoration: underline;
+  text-decoration-color: var(--red);
+  text-underline-offset: 6px;
+  text-decoration-thickness: 0.5px;
 }
 
 .nav-links.show { 
@@ -184,20 +182,24 @@ body {
   h3 {
     font-size: 1rem;
   }
+  .logo img {
+    height: 45px;
+  }
 }
 
 @media screen and (max-width: 800px) {
   .project-grid {
     column-count: 1;
   }
+
   h2 {
     font-size: 1.8rem;
   }
   h3 {
     font-size: 1.2rem;
   }
-  .logo {
-    width: 160px;
+  .logo img {
+    height: 40px;
   }
 }
 
@@ -208,6 +210,7 @@ body {
   }
   .nav-links { 
     display: flex !important; 
+    align-items: flex-end;
     position: static;   /* Removes absolute positioning on desktop */
     width: auto;        /* Resets width */
     box-shadow: none;   /* Removes shadow on desktop */
@@ -222,26 +225,17 @@ body {
   .project-grid {
     column-count: 1;
   }
-  p{
-    font-size: 0.9rem;
-  }
   h2 {
     font-size: 1rem;
   }
   h3 {
     font-size: 1rem;
   }
-  .logo {
-    width: 150px;
-  }
 }
 
 @media screen and (max-width: 400px) {
   .project-grid {
     column-count: 1;
-  }
-  p{
-    font-size: 0.8rem;
   }
   h2 {
     font-size: 0.8rem;
