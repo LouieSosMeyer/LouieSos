@@ -2,15 +2,15 @@ export class NavbarComponent extends HTMLElement {
   connectedCallback() {
     this.innerHTML = `
       <div class="navbar">
-        <a href="/index.html" class="logo">
+        <a href="./index.html" class="logo">
           <img src="./assets/louie-logo-brown.png">
         </a>
         <button class="burger" style="font-size: 3rem;">&#9776;</button>
         <div class="nav-links">
-          <a href="/index.html"><h2>Projects</h2></a>
-          <a href="/teaching.html"><h2>Teaching</h2></a>
-          <a href="/writing.html"><h2>Writing</h2></a>
-          <a href="/about.html"><h2>About</h2></a>
+          <a href="./index.html"><h2>Projects</h2></a>
+          <a href="./teaching.html"><h2>Teaching</h2></a>
+          <a href="./writing.html"><h2>Writing</h2></a>
+          <a href="./about.html"><h2>About</h2></a>
         </div>
       </div>
     `;
