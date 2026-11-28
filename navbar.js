@@ -9,7 +9,6 @@ export class NavbarComponent extends HTMLElement {
         <div class="nav-links">
           <a href="./index.html"><h2>Projects</h2></a>
           <a href="./teaching.html"><h2>Teaching</h2></a>
-          <a href="./writing.html"><h2>Writing</h2></a>
           <a href="./about.html"><h2>About</h2></a>
         </div>
       </div>
