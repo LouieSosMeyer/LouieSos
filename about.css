@@ -1,0 +1,246 @@
+:root {
+  --custom-border-width: 1px;
+  --background-color-primary: #e6ddc4;
+  --red: #AD4525;
+  --brown: #816557;
+}
+
+@font-face {
+  /*
+    Source - https://stackoverflow.com/a/43572725
+    Posted by Fidel
+    Retrieved 2026-04-24, License - CC BY-SA 3.0
+    */
+  font-family: MedievalSharp;
+  src: url("./fonts/MedievalSharp-Regular.ttf");
+}
+
+@font-face {
+    font-family: RobotoLight;
+    src: url('.fonts/RobotoMono-Light.ttf');
+}
+
+@font-face {
+    font-family: RobotoMedium;
+    src: url('.fonts/RobotoMono-Medium.ttf');
+}
+
+@font-face {
+    font-family: RobotoBold;
+    src: url('.fonts/RobotoMono-Bold.ttf');
+}
+
+main p {
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background-color-primary);
+}
+
+h2 {
+  font-family: "MedievalSharp", regular;
+  font-weight: 1000;
+  font-style: normal;
+  -webkit-text-stroke-color: #ad4525;
+  -webkit-text-stroke-width: 1px;
+  font-size: 2.4rem;
+  color: var(--red)
+}
+
+h3 {
+  color: #816557; 
+  font-family: "RobotoLight";
+  font-size: 18px;
+  margin-left: 20px;
+  margin-right: 20px;
+  text-align: left;
+}
+
+p {
+  font-family: "Roboto Mono";
+  text-align: center;
+
+  font-weight: 300;
+  font-size: 16px;
+  color: #816557;
+  margin-left: 20px;
+  margin-right: 20px;
+  text-align: left;
+
+}
+
+p b{
+  font-weight: 600;
+}
+
+.navbar { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center;
+  position: relative;
+  background: var(--background-color-primary); 
+  padding: 10px 20px; 
+  z-index: 1000;
+}
+
+.burger { 
+  font-size: 24px; 
+  color: var(--red); 
+  background: none; 
+  border: none; 
+  cursor: pointer; 
+}
+
+/* Mobile view: hidden by default, styled as a right-aligned dropdown box */
+.nav-links { 
+  display: none; 
+}
+
+.nav-links a {
+  text-decoration: none; 
+  display: flex; 
+  align-items: flex-end;
+  padding: 0 10px;
+}
+
+.nav-links h2 {
+  margin: 0;
+}
+
+/* Style for the active nav link's heading */
+.nav-links a.active h2 {
+  text-decoration: underline;
+  text-decoration-color: var(--red);
+  text-underline-offset: 6px;
+  text-decoration-thickness: 0.5px;
+}
+
+.nav-links.show { 
+  display: block; 
+  background: var(--background-color-primary);
+  position: absolute;   
+  top: 100%;            /* Positions it right at the bottom edge of the navbar */
+  right: 20px;          /* Aligns it to the right side, matching navbar padding */
+  min-width: 110px;     /* Gives the box a clean, consistent width */
+  border: solid;
+  border-color: var(--brown);
+  border-width: 1px;
+}
+
+.nav-links.show a { 
+  display: block; 
+  text-decoration: none; 
+  padding: 12px 16px;   /* Padding inside the box */
+  border-bottom: 1px solid rgba(129, 101, 87, 0.2); /* Optional: subtle separator line between links */
+}
+
+/* Removes the border on the very last link */
+.nav-links a:last-child {
+  border-bottom: none;
+}
+
+.logo {
+  display: flex;       /* <-- Ensures the link container centers the image nicely */
+  align-items: start; 
+}
+
+.logo img { 
+  height: 50px; 
+  width: auto;  
+  display: block; 
+}
+
+.about-box {
+  width: 80vw;
+  margin: 2rem auto;
+  box-sizing: border-box;
+  padding: 1rem;
+  border: 1px solid #816557;
+  text-align: center;
+}
+
+@media screen and (max-width: 1000px) {
+  .project-grid {
+    column-gap: 20px;
+    row-gap: 20px;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+  h3 {
+    font-size: 1rem;
+  }
+  .logo img {
+    height: 45px;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .project-grid {
+    column-count: 1;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+  h3 {
+    font-size: 1.2rem;
+  }
+  .logo img {
+    height: 40px;
+  }
+}
+
+/* Tablet & Desktop view (min-width: 600px) */
+@media (min-width: 700px) {
+  .burger { 
+    display: none; 
+  }
+  .nav-links { 
+    display: flex !important; 
+    align-items: flex-end;
+    position: static;   /* Removes absolute positioning on desktop */
+    width: auto;        /* Resets width */
+    box-shadow: none;   /* Removes shadow on desktop */
+    background: transparent; 
+  }
+  .nav-links a { 
+    padding: 0 10px; 
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .project-grid {
+    column-count: 1;
+  }
+  p {
+    font-size: 0.8rem;
+  }
+  h2 {
+    font-size: 1rem;
+  }
+  h3 {
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .project-grid {
+    column-count: 1;
+  }
+  p {
+    font-size: 0.8rem;
+  }
+  h2 {
+    font-size: 0.8rem;
+  }
+  h3 {
+    font-size: 0.8rem;
+  }
+  .logo {
+    width: 140px;
+  }
+}

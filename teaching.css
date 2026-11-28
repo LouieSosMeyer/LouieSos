@@ -43,14 +43,15 @@ h2 {
 h3 {
   color: #816557; 
   font-family: "RobotoLight";
-  font-size: 20px;
+  font-size: 18px;
   margin-left: 20px;
   margin-right: 20px;
   text-align: left;
 }
 
 p {
-  font-family: "RobotoLight";
+  font-family: "Roboto Mono";
+  font-weight: 300;
   font-size: 16px;
   color: #816557;
   margin-left: 20px;
@@ -60,9 +61,7 @@ p {
 }
 
 p b{
-  color: var(--brown); 
-  font-weight: 2000;
-  font-family: "RobotoMedium";
+  font-weight: 600;
 }
 
 body {
