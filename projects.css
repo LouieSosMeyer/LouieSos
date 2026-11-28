@@ -17,22 +17,22 @@
     Retrieved 2026-04-24, License - CC BY-SA 3.0
     */
   font-family: MedievalSharp;
-  src: url("/fonts/MedievalSharp-Regular.ttf");
+  src: url("./fonts/MedievalSharp-Regular.ttf");
 }
 
 @font-face {
   font-family: RobotoLight;
-  src: url("fonts/RobotoMono-Light.ttf");
+  src: url(".fonts/RobotoMono-Light.ttf");
 }
 
 @font-face {
   font-family: RobotoMedium;
-  src: url("fonts/RobotoMono-Medium.ttf");
+  src: url(".fonts/RobotoMono-Medium.ttf");
 }
 
 @font-face {
   font-family: RobotoBold;
-  src: url("fonts/RobotoMono-Bold.ttf");
+  src: url(".fonts/RobotoMono-Bold.ttf");
 }
 
 h2 {

@@ -12,7 +12,7 @@ export class FlipCard extends HTMLElement {
           <div class="card-front">
             <h3>${frontTitle}</h3>
             ${frontImg ? `<img src="${frontImg}" alt="${frontTitle}">` : ''}
-            ${frontVideo ? `<video src="${frontVideo}" autoplay loop type="video/mp4"></video >` : ''}
+            ${frontVideo ? `<video src="${frontVideo}" playsinline autoplay loop type="video/mp4"></video >` : ''}
           </div>
           <div class="card-back">
             <h3>${backText}</h3>
