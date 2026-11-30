@@ -149,14 +149,24 @@ body {
 }
 
 .project-grid {
-  column-count: 2;
-  column-gap: 40px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
   padding: 20px;
-  width: 100%;
-  column-width: auto; /* Ensures cards fill columns evenly */
-  height: fit-content;
+  box-sizing: border-box;
 }
 
+.project-column {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  min-width: 0;
+}
+
+flip-card {
+  display: block;
+  min-width: 0;
+}
 /* Flip card documentation
 https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_flip_card
 */
@@ -241,8 +251,13 @@ https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_flip_card
 }
 
 @media screen and (max-width: 800px) {
-  .project-grid {
-    column-count: 1;
+   .project-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .project-column {
+    gap: 20px;
   }
 
   h2 {
